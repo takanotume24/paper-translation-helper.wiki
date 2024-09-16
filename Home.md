@@ -1,1 +1,1 @@
-Welcome to the paper-transration-helper wiki!
+Welcome to the paper-translation-helper wiki!
